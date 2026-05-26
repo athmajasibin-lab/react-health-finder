@@ -1,16 +1,81 @@
-# React + Vite
+#  Health Facility Finder — Clinical Directory Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An optimized, responsive, and high-density medical facility location dashboard built using **React** and **Vite**. This platform allows clinicians, dispatchers, and patients to seamlessly query, filter, and identify healthcare hubs (Hospitals, Clinics, and Labs) across regional zones.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+* **Real-time Search & Filtering:** Instantly parse through extensive clinical facility registries by name, type, or regional location.
+* **Semantic Dark-Mode UI:** High-contrast layout designed for reducing eye strain in low-light environments, such as night shifts in medical command centers.
+* **Modular Card Architecture:** Streamlined structural units that clearly separate facility types (Hospital, Clinic, Lab) and location metrics at a glance.
+* **Blazing Fast HMR:** Scaffolding powered by Vite for instant Hot Module Replacement during development.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Core Framework:** React 18+
+* **Build Architecture:** Vite (Optimized asset bundling)
+* **Styling Foundation:** Custom Semantic CSS / Component Tokens
+* **Code Quality Engine:** ESLint with strict architectural rules
+
+---
+
+## Component Registry
+
+REACT-HEALTH-FINDER/
+├── dist/                     # Optimized, compiled production build output
+├── public/                   # Static assets (favicons, manifest metadata)
+├── src/                      # Application core workspace
+│   ├── assets/               # Graphics, media files, and branding elements
+│   │   └── react.svg
+│   ├── components/           # Reusable functional UI UI components
+│   │   ├── FacilityCard.jsx  # Individual health hub display module
+│   │   ├── FilterDropdown.jsx# Dropdown selector to switch facility categories
+│   │   └── SearchBar.jsx     # Live context filter input string
+│   ├── App.css               # Component layout-specific container styles
+│   ├── App.jsx               # Master parent layout and active state container
+│   ├── data.js               # Mock data registry for Kerala regional facilities
+│   ├── index.css             # Global document typography rules and styling anchors
+│   └── main.jsx              # Application entry point and DOM mounting pipeline
+├── .gitignore                # Rules for excluding dependency modules from commits
+├── eslint.config.js          # Code quality and syntax consistency engine rules
+├── index.html                # Single-page template index frame
+├── package-lock.json         # Dependency tree state configuration tracking lock
+├── package.json              # Project manifest, script hooks, and module maps
+├── README.md                 # Project centerpiece portfolio presentation documentation
+└── vite.config.js            # Bundler configurations and compilation hooks
+
+
+
+
+Getting Started
+Follow these steps to spin up the development environment locally:
+
+1. Clone the Repository
+Bash
+git clone [https://github.com/athmajasibin-lab/react-health-finder.git](https://github.com/athmajasibin-lab/react-health-finder.git)
+cd hms-design-system
+2. Install Project Dependencies
+Bash
+npm install
+3. Launch the Development Server
+Bash
+npm run dev
+Once initialized, open your browser and navigate to the local host address provided in your terminal (usually http://localhost:5173).
+
+4. Build for Production Compilation
+To compile and optimize the application assets for deployment (e.g., GitHub Pages, Vercel):
+
+Bash
+npm run build
+
+
+Expanding to Production Layouts
+For production deployments, integrating TypeScript with type-aware linting rules is recommended to maintain enterprise-grade security over patient and facility data arrays. Check out the React TypeScript Vite Template to upgrade configuration files.
+
+Author
+GitHub: @athmajasibin-lab
+
+Email: athmajasibin@gmail.com
